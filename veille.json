@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T08:51:37.179263+01:00",
+  "updated_at": "2026-11-28T21:06:01.030876+01:00",
   "source": "python_rss_sans_ia",
   "articles": [
     {
@@ -63,6 +63,32 @@
       "publisher_url": "https://www.lemessager.fr",
       "source_channel": "Sécheresse et étiage",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRXE4c3RuTXZkdjZNTDNScTJmTkstVXpZbW5ReGtBWTlaYndpelMyalhDY1lsMVJLS0txRTRPTG9XdXJPQ2N4SG9zT1R3Z0U5aDJmTUpDRzZLTnRBZXE3MlhIbTNDczJCMi1QWFRKVFNLSUJsTFNuSnZQQkFZNHM5ZDY1Sm5oYXBkRVpUdEszWTh6LUg1am9ZQzlPQ1p3TUZFWlpxam1vcTBORkxZYV9GZWFmR0Z0RGZ6ZnRSZHpWTDF4RFlVSmtKc004SVpmZ2M?oc=5",
+      "pir": "PIR-2",
+      "indicator": "Sécheresse ou étiage",
+      "score": 9,
+      "score_details": {
+        "pir": 3,
+        "indicateur": 3,
+        "impact_local": 2,
+        "source_primaire_ou_AB": 0,
+        "nouveaute": 1
+      },
+      "justification": "Correspondance lexicale vérifiable — à confirmer",
+      "cote": "F6",
+      "status": "",
+      "confidence": "non evaluee",
+      "demo": false,
+      "verification": "A vérifier : origine primaire, texte complet, date, effet réel sur le parcours."
+    },
+    {
+      "id": "rss-38c2d0aabfc2f9bdcd",
+      "date": "2026-10-16",
+      "title": "Haute-Savoie : désormais, 5 des 9 bassins sont en crise à cause de la sécheresse - Radio Mont Blanc",
+      "summary": "Haute-Savoie : désormais, 5 des 9 bassins sont en crise à cause de la sécheresse Radio Mont Blanc",
+      "source": "Radio Mont Blanc (via Google Actualités)",
+      "publisher_url": "https://radiomontblanc.fr",
+      "source_channel": "Sécheresse et étiage",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNHdKek5LeXozYkJHaThFT1llX0FUdFdlQUQ3SEVwUVY2YjdmNzJJWUxtT042dEhVd3pvTDhmM1BzclNBSEN4MmxReG5TOG54SFJlbHN1TWJiV2oxRy1iV0tSSmlHeHNzZk9rNXFwZjZoMVE4VDZsSGhrX1ZVak94bzdvVnJNT2YxaWs2ZnlRNHE0ZVZTYXVBLUVSX2oxV2tUbXA3Q2g4S2k0RXBFaTFYcXp6NmRsRExa?oc=5",
       "pir": "PIR-2",
       "indicator": "Sécheresse ou étiage",
       "score": 9,
@@ -160,10 +186,12 @@
     }
   ],
   "stats": {
-    "new_articles": 0,
+    "new_articles": 1,
     "feeds_ok": 6,
     "feeds_failed": 0,
-    "errors": [],
+    "errors": [
+      "Surveillance pref-peche74 : RemoteDisconnected : Remote end closed connection without response"
+    ],
     "note": "Triage lexical automatique. A6/B6/F6 : la crédibilité des faits reste NON vérifiée."
   }
 }
