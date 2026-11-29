@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T21:06:01.030876+01:00",
+  "updated_at": "2026-11-29T08:29:54.017640+01:00",
   "source": "python_rss_sans_ia",
   "articles": [
     {
@@ -186,12 +186,10 @@
     }
   ],
   "stats": {
-    "new_articles": 1,
+    "new_articles": 0,
     "feeds_ok": 6,
     "feeds_failed": 0,
-    "errors": [
-      "Surveillance pref-peche74 : RemoteDisconnected : Remote end closed connection without response"
-    ],
+    "errors": [],
     "note": "Triage lexical automatique. A6/B6/F6 : la crédibilité des faits reste NON vérifiée."
   }
 }
