@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T08:57:07.260804+01:00",
+  "updated_at": "2026-12-04T21:53:00.118987+01:00",
   "source": "python_rss_sans_ia",
   "articles": [
     {
@@ -187,9 +187,16 @@
   ],
   "stats": {
     "new_articles": 0,
-    "feeds_ok": 6,
-    "feeds_failed": 0,
-    "errors": [],
+    "feeds_ok": 0,
+    "feeds_failed": 6,
+    "errors": [
+      "Flux PIR1-regles : HTTPError: HTTP Error 503: Service Unavailable",
+      "Flux PIR1-consultations : HTTPError: HTTP Error 503: Service Unavailable",
+      "Flux PIR2-etiage : HTTPError: HTTP Error 503: Service Unavailable",
+      "Flux PIR2-crues : HTTPError: HTTP Error 503: Service Unavailable",
+      "Flux PIR3-pollution : HTTPError: HTTP Error 503: Service Unavailable",
+      "Flux PIR3-etudes : HTTPError: HTTP Error 503: Service Unavailable"
+    ],
     "note": "Triage lexical automatique. A6/B6/F6 : la crédibilité des faits reste NON vérifiée."
   }
 }
