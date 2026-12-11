@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T23:48:53.132919+01:00",
+  "updated_at": "2026-12-11T16:10:08.681175+01:00",
   "source": "python_rss_sans_ia",
   "articles": [
     {
@@ -187,10 +187,10 @@
   ],
   "stats": {
     "new_articles": 0,
-    "feeds_ok": 6,
-    "feeds_failed": 0,
+    "feeds_ok": 5,
+    "feeds_failed": 1,
     "errors": [
-      "Surveillance pref-peche74 : RemoteDisconnected : Remote end closed connection without response"
+      "Flux PIR2-crues : HTTPError: HTTP Error 429: Too Many Requests"
     ],
     "note": "Triage lexical automatique. A6/B6/F6 : la crédibilité des faits reste NON vérifiée."
   }
