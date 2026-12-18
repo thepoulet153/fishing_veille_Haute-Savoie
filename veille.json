@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:48:51.170102+01:00",
+  "updated_at": "2026-12-18T23:00:28.971904+01:00",
   "source": "python_rss_sans_ia",
   "articles": [
     {
@@ -209,7 +209,7 @@
     }
   ],
   "stats": {
-    "new_articles": 1,
+    "new_articles": 0,
     "feeds_ok": 6,
     "feeds_failed": 0,
     "errors": [],
