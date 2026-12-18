@@ -1,7 +1,30 @@
 {
-  "updated_at": "2026-12-18T06:26:19.015511+01:00",
+  "updated_at": "2026-12-18T13:48:51.170102+01:00",
   "source": "python_rss_sans_ia",
   "articles": [
+    {
+      "id": "monitor-pref-peche74-211cef1a0f38",
+      "date": "2026-12-18",
+      "title": "Page surveillée modifiée : Préfecture 74 — pêche en eau douce",
+      "summary": "Une modification technique du contenu principal a été détectée. Sa signification n'est pas vérifiée : comparer la version et consulter les textes officiels.",
+      "source": "Préfecture 74 — pêche en eau douce",
+      "url": "https://www.haute-savoie.gouv.fr/Actions-de-l-Etat/Vos-loisirs/Peche/Peche-en-eau-douce",
+      "pir": "PIR-1",
+      "indicator": "Modification de page à vérifier",
+      "score": 5,
+      "score_details": {
+        "pir": 3,
+        "indicateur": 0,
+        "impact_local": 0,
+        "source_primaire_ou_AB": 1,
+        "nouveaute": 1
+      },
+      "cote": "A6",
+      "demo": false,
+      "status": "a_analyser",
+      "confidence": "non evaluee",
+      "verification": "Contrôler à la main les différences HTML/texte avant toute conclusion."
+    },
     {
       "id": "rss-bba501424f370a949c",
       "date": "2026-11-24",
@@ -186,12 +209,10 @@
     }
   ],
   "stats": {
-    "new_articles": 0,
+    "new_articles": 1,
     "feeds_ok": 6,
     "feeds_failed": 0,
-    "errors": [
-      "Surveillance pref-peche74 : HTTPError : HTTP Error 404: Not Found"
-    ],
+    "errors": [],
     "note": "Triage lexical automatique. A6/B6/F6 : la crédibilité des faits reste NON vérifiée."
   }
 }
