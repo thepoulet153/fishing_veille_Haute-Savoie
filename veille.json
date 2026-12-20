@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:20:50.747538+01:00",
+  "updated_at": "2026-12-20T06:04:24.351377+01:00",
   "source": "python_rss_sans_ia",
   "articles": [
     {
@@ -46,6 +46,32 @@
       },
       "justification": "Correspondance lexicale vérifiable — à confirmer",
       "cote": "F6",
+      "status": "",
+      "confidence": "non evaluee",
+      "demo": false,
+      "verification": "A vérifier : origine primaire, texte complet, date, effet réel sur le parcours."
+    },
+    {
+      "id": "rss-310daa2f98ab42919b",
+      "date": "2026-11-23",
+      "title": "Sécheresse - Haute-savoie.gouv",
+      "summary": "Sécheresse Haute-savoie.gouv",
+      "source": "Haute-savoie.gouv (via Google Actualités)",
+      "publisher_url": "https://www.haute-savoie.gouv.fr",
+      "source_channel": "Sécheresse et étiage",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbjVDRktWVkUzSm5VcnVaT1lPRmZSYUFMSHcyX1NJTTM1TVIyQ1lmUV9pYlBPWnZuZ3JwRFlEQUhiQjM4SHNLR3VQOUs0SDZuZ3JzV04zQjR2Q1JyM3BVblJqZWVLb0VjZ3FJRFVCRGxVLWRaaHZaX1k1THBoU3VER2dsTEVwanlQbXFOcG9PR0l1bExGNk5GMXZETzJ2U3M?oc=5",
+      "pir": "PIR-2",
+      "indicator": "Sécheresse ou étiage",
+      "score": 10,
+      "score_details": {
+        "pir": 3,
+        "indicateur": 3,
+        "impact_local": 2,
+        "source_primaire_ou_AB": 1,
+        "nouveaute": 1
+      },
+      "justification": "Correspondance lexicale vérifiable — à confirmer",
+      "cote": "A6",
       "status": "",
       "confidence": "non evaluee",
       "demo": false,
@@ -209,7 +235,7 @@
     }
   ],
   "stats": {
-    "new_articles": 0,
+    "new_articles": 1,
     "feeds_ok": 6,
     "feeds_failed": 0,
     "errors": [],
