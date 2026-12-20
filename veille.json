@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T06:04:24.351377+01:00",
+  "updated_at": "2026-12-20T13:20:58.576968+01:00",
   "source": "python_rss_sans_ia",
   "articles": [
     {
@@ -235,10 +235,14 @@
     }
   ],
   "stats": {
-    "new_articles": 1,
-    "feeds_ok": 6,
-    "feeds_failed": 0,
-    "errors": [],
+    "new_articles": 0,
+    "feeds_ok": 3,
+    "feeds_failed": 3,
+    "errors": [
+      "Flux PIR1-regles : HTTPError: HTTP Error 429: Too Many Requests",
+      "Flux PIR3-pollution : HTTPError: HTTP Error 429: Too Many Requests",
+      "Flux PIR3-etudes : HTTPError: HTTP Error 429: Too Many Requests"
+    ],
     "note": "Triage lexical automatique. A6/B6/F6 : la crédibilité des faits reste NON vérifiée."
   }
 }
