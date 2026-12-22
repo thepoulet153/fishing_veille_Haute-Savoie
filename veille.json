@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-22T15:04:54.026268+01:00",
+  "updated_at": "2026-12-23T00:09:17.648214+01:00",
   "source": "python_rss_sans_ia",
   "articles": [
+    {
+      "id": "rss-b50638edd34dd39838",
+      "date": "2026-12-22",
+      "title": "Pollution dans l’Arve: incident clos - ge.ch",
+      "summary": "Pollution dans l’Arve: incident clos ge.ch",
+      "source": "ge.ch (via Google Actualités)",
+      "publisher_url": "https://www.ge.ch",
+      "source_channel": "Pollution et mortalité",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mOFI3QzE5LXc5UDYtdlRqVExXUUxmZUdVb1NBdEpvV3Z1WEk1T0QwMEQ1bVF5bVJGc0NobklNeXB6RExDZXl5bG9SN1NUem91NEplWmlQOGNqUXVHbHRtNG1UMmwyQ3V3VERsaQ?oc=5",
+      "pir": "PIR-3",
+      "indicator": "Pollution de milieu aquatique",
+      "score": 9,
+      "score_details": {
+        "pir": 3,
+        "indicateur": 3,
+        "impact_local": 2,
+        "source_primaire_ou_AB": 0,
+        "nouveaute": 1
+      },
+      "justification": "Correspondance lexicale vérifiable — à confirmer",
+      "cote": "F6",
+      "status": "",
+      "confidence": "non evaluee",
+      "demo": false,
+      "verification": "A vérifier : origine primaire, texte complet, date, effet réel sur le parcours."
+    },
+    {
+      "id": "rss-c491da6f508405788a",
+      "date": "2026-12-22",
+      "title": "Après la pollution de l’Arve, Genève retire ses barrages mercredi - Tribune de Genève",
+      "summary": "Après la pollution de l’Arve, Genève retire ses barrages mercredi Tribune de Genève",
+      "source": "Tribune de Genève (via Google Actualités)",
+      "publisher_url": "https://www.tdg.ch",
+      "source_channel": "Pollution et mortalité",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYUlFRG5xTWdlczY0eHltWFNMekluS1k4QnJqZS1UQ2VzZ0t0M25PaXIwWjJzZ0tlSVJNQ1pzUkpwNTRkb0FJS2hNWDN3Y2laZ0ZtZUp4QXNIRGwtUUZjcWJvcFZyZWp1ckR1WlVpVEFVODVnMGNuN21uZmdHbnk4UjFHa09SQU00?oc=5",
+      "pir": "PIR-3",
+      "indicator": "Pollution de milieu aquatique",
+      "score": 9,
+      "score_details": {
+        "pir": 3,
+        "indicateur": 3,
+        "impact_local": 2,
+        "source_primaire_ou_AB": 0,
+        "nouveaute": 1
+      },
+      "justification": "Correspondance lexicale vérifiable — à confirmer",
+      "cote": "F6",
+      "status": "",
+      "confidence": "non evaluee",
+      "demo": false,
+      "verification": "A vérifier : origine primaire, texte complet, date, effet réel sur le parcours."
+    },
+    {
+      "id": "rss-4ea5173b3320d819c2",
+      "date": "2026-12-22",
+      "title": "Le canton de Genève lève l'alerte liée à la pollution de l'Arve - Leman bleu",
+      "summary": "Le canton de Genève lève l'alerte liée à la pollution de l'Arve Leman bleu",
+      "source": "Leman bleu (via Google Actualités)",
+      "publisher_url": "https://www.lemanbleu.ch",
+      "source_channel": "Pollution et mortalité",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONElMTEFKLWhZTWJqeWc3emV4b19nTktPa0V3NTFteGlhNnNaUS1hclhMLURlZVpYeHpWU19tRUNIQ1NlVHA5X20tMjQ1VGJKUlFiZEk5ZGVQOV91UTB4a0JkSl9mVWNyUzJ3V0JNZWZDWl9keVg1R0ExNFFOTFNNWndxcnpLc0xMSzN6blNGUk9NdEJFbGdodEpMdDhta2l0b0wzRkItOEFJTkcwbUJ1SWQ1anM?oc=5",
+      "pir": "PIR-3",
+      "indicator": "Pollution de milieu aquatique",
+      "score": 9,
+      "score_details": {
+        "pir": 3,
+        "indicateur": 3,
+        "impact_local": 2,
+        "source_primaire_ou_AB": 0,
+        "nouveaute": 1
+      },
+      "justification": "Correspondance lexicale vérifiable — à confirmer",
+      "cote": "F6",
+      "status": "",
+      "confidence": "non evaluee",
+      "demo": false,
+      "verification": "A vérifier : origine primaire, texte complet, date, effet réel sur le parcours."
+    },
     {
       "id": "rss-57fb4bed12b49f5ff4",
       "date": "2026-12-21",
@@ -287,7 +365,7 @@
     }
   ],
   "stats": {
-    "new_articles": 0,
+    "new_articles": 3,
     "feeds_ok": 6,
     "feeds_failed": 0,
     "errors": [],
