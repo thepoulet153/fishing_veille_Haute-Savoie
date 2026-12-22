@@ -1,7 +1,59 @@
 {
-  "updated_at": "2026-12-21T16:27:16.085647+01:00",
+  "updated_at": "2026-12-22T01:38:23.959766+01:00",
   "source": "python_rss_sans_ia",
   "articles": [
+    {
+      "id": "rss-57fb4bed12b49f5ff4",
+      "date": "2026-12-21",
+      "title": "Pollution aux hydrocarbures dans l’Arve : Genève déconseille la pêche - La Télé",
+      "summary": "Pollution aux hydrocarbures dans l’Arve : Genève déconseille la pêche La Télé",
+      "source": "La Télé (via Google Actualités)",
+      "publisher_url": "https://latele.ch",
+      "source_channel": "Arrêtés et règles",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcmVfaUdVU19taE5TTGdkRVcwQmwwekVEX0I0SW5RTGtGQzNWQ0xreUFpS09zbnVVZ1RMaUJoTm9MVzB2UTFwdlpLMGR3Tk1aeUdlRjBUd0JYc01qR252Tm8xSGRkU0dyOXZKM1BGZ2tOVlpnTkxUbi01cTBtdkUxRVlUYU9BYkR1?oc=5",
+      "pir": "PIR-3",
+      "indicator": "Pollution de milieu aquatique",
+      "score": 9,
+      "score_details": {
+        "pir": 3,
+        "indicateur": 3,
+        "impact_local": 2,
+        "source_primaire_ou_AB": 0,
+        "nouveaute": 1
+      },
+      "justification": "Correspondance lexicale vérifiable — à confirmer",
+      "cote": "F6",
+      "status": "",
+      "confidence": "non evaluee",
+      "demo": false,
+      "verification": "A vérifier : origine primaire, texte complet, date, effet réel sur le parcours."
+    },
+    {
+      "id": "rss-680adbd5b1bd104fa2",
+      "date": "2026-12-21",
+      "title": "Une pollution aux hydrocarbures en Haute-Savoie menace l'Arve et le Rhône genevois - Le Temps",
+      "summary": "Une pollution aux hydrocarbures en Haute-Savoie menace l'Arve et le Rhône genevois Le Temps",
+      "source": "Le Temps (via Google Actualités)",
+      "publisher_url": "https://www.letemps.ch",
+      "source_channel": "Pollution et mortalité",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZE42SE1CMC1yc3FMU2IwMUFWdF9lTlkwY0lGdkZCRXJzeHpnMldIeTBYc3R1MkNNckotREZ0MGJhbi1Kd0RhOFNIalJxZm9rTWFpUG4zZ01fSndSU0lRTmw0bjlyeEgxWmdkenByT19KZXRYTUVidUQzQnZIQllJMi0zbDVUTksteFdQYXcwSXhqaTZ6NUoxM0dFX0t4NFE5bEJ3TlRZdWVnYXVzYlZHTHJXTnFSek9mb0pv?oc=5",
+      "pir": "PIR-3",
+      "indicator": "Pollution de milieu aquatique",
+      "score": 9,
+      "score_details": {
+        "pir": 3,
+        "indicateur": 3,
+        "impact_local": 2,
+        "source_primaire_ou_AB": 0,
+        "nouveaute": 1
+      },
+      "justification": "Correspondance lexicale vérifiable — à confirmer",
+      "cote": "F6",
+      "status": "",
+      "confidence": "non evaluee",
+      "demo": false,
+      "verification": "A vérifier : origine primaire, texte complet, date, effet réel sur le parcours."
+    },
     {
       "id": "monitor-pref-peche74-211cef1a0f38",
       "date": "2026-12-18",
@@ -235,7 +287,7 @@
     }
   ],
   "stats": {
-    "new_articles": 0,
+    "new_articles": 2,
     "feeds_ok": 6,
     "feeds_failed": 0,
     "errors": [],
