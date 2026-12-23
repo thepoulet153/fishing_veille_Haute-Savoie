@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:51:44.743706+01:00",
+  "updated_at": "2026-12-23T23:58:31.116598+01:00",
   "source": "python_rss_sans_ia",
   "articles": [
     {
@@ -366,11 +366,9 @@
   ],
   "stats": {
     "new_articles": 0,
-    "feeds_ok": 5,
-    "feeds_failed": 1,
-    "errors": [
-      "Flux PIR3-pollution : HTTPError: HTTP Error 429: Too Many Requests"
-    ],
+    "feeds_ok": 6,
+    "feeds_failed": 0,
+    "errors": [],
     "note": "Triage lexical automatique. A6/B6/F6 : la crédibilité des faits reste NON vérifiée."
   }
 }
