@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:57:47.974061+01:00",
+  "updated_at": "2026-12-26T06:55:28.264609+01:00",
   "source": "python_rss_sans_ia",
   "articles": [
     {
@@ -63,6 +63,32 @@
       "publisher_url": "https://www.lemanbleu.ch",
       "source_channel": "Pollution et mortalité",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONElMTEFKLWhZTWJqeWc3emV4b19nTktPa0V3NTFteGlhNnNaUS1hclhMLURlZVpYeHpWU19tRUNIQ1NlVHA5X20tMjQ1VGJKUlFiZEk5ZGVQOV91UTB4a0JkSl9mVWNyUzJ3V0JNZWZDWl9keVg1R0ExNFFOTFNNWndxcnpLc0xMSzN6blNGUk9NdEJFbGdodEpMdDhta2l0b0wzRkItOEFJTkcwbUJ1SWQ1anM?oc=5",
+      "pir": "PIR-3",
+      "indicator": "Pollution de milieu aquatique",
+      "score": 9,
+      "score_details": {
+        "pir": 3,
+        "indicateur": 3,
+        "impact_local": 2,
+        "source_primaire_ou_AB": 0,
+        "nouveaute": 1
+      },
+      "justification": "Correspondance lexicale vérifiable — à confirmer",
+      "cote": "F6",
+      "status": "",
+      "confidence": "non evaluee",
+      "demo": false,
+      "verification": "A vérifier : origine primaire, texte complet, date, effet réel sur le parcours."
+    },
+    {
+      "id": "rss-908ba42a9c2c908049",
+      "date": "2026-12-22",
+      "title": "Une pollution aux hydrocarbures dans l’Arve inquiète jusqu’en Suisse - Le Messager",
+      "summary": "Une pollution aux hydrocarbures dans l’Arve inquiète jusqu’en Suisse Le Messager",
+      "source": "Le Messager (via Google Actualités)",
+      "publisher_url": "https://www.lemessager.fr",
+      "source_channel": "Pollution et mortalité",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWndnRG0zbEh3YlBEZTZVUGV5TS1sazdqX1NzcXVMSTRieE9FRXdMNmFWMUJlb2dFdmpKS3RTZm5RNGpMOEFtbmhWZ0RQRmFxblhrdG80eDV5Z0xDNmlxN3VqQmZEc3cyUzZlVTdQbWxtWDVsSGk5SDNpUGhoeHlJWHdBZjJjTVhwbUpSZEN1QVg4WlZibE5wdW5iVERJM0lmdHU5YVIxYktZYnZiTDg1ajJQeFdVZkNUT1BnckZjZnU?oc=5",
       "pir": "PIR-3",
       "indicator": "Pollution de milieu aquatique",
       "score": 9,
@@ -365,7 +391,7 @@
     }
   ],
   "stats": {
-    "new_articles": 0,
+    "new_articles": 1,
     "feeds_ok": 6,
     "feeds_failed": 0,
     "errors": [],
