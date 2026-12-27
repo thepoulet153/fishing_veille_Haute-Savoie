@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-26T22:51:47.645638+01:00",
+  "updated_at": "2026-12-27T06:48:33.453265+01:00",
   "source": "python_rss_sans_ia",
   "articles": [
+    {
+      "id": "rss-8fed5391d1bfcff89a",
+      "date": "2026-12-27",
+      "title": "Lac Annecy : la sécheresse fait baisser le niveau en octobre 2026 - horticulture-abadie-pyrenees.com",
+      "summary": "Lac Annecy : la sécheresse fait baisser le niveau en octobre 2026 horticulture-abadie-pyrenees.com",
+      "source": "horticulture-abadie-pyrenees.com (via Google Actualités)",
+      "publisher_url": "https://horticulture-abadie-pyrenees.com",
+      "source_channel": "Crues et conditions",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdDJGTXNCNDFsWkZmalpULXJxYVMyazNWV1JoYWVJaU9TcmV0SjZUTU83WmpNcksxRGh1dzFqUjJuVUNERVpfb1E0eUdIZVpHLWoySW92Mm50NEZaa1lDb01wOFNOUjlhVEZqSGwxekU1a3Z2QVFrbnNqenlxMURpWWlSQXNxdW5LTHMtUkFyaHA?oc=5",
+      "pir": "PIR-2",
+      "indicator": "Sécheresse ou étiage",
+      "score": 9,
+      "score_details": {
+        "pir": 3,
+        "indicateur": 3,
+        "impact_local": 2,
+        "source_primaire_ou_AB": 0,
+        "nouveaute": 1
+      },
+      "justification": "Correspondance lexicale vérifiable — à confirmer",
+      "cote": "F6",
+      "status": "",
+      "confidence": "non evaluee",
+      "demo": false,
+      "verification": "A vérifier : origine primaire, texte complet, date, effet réel sur le parcours."
+    },
     {
       "id": "rss-b50638edd34dd39838",
       "date": "2026-12-22",
@@ -391,7 +417,7 @@
     }
   ],
   "stats": {
-    "new_articles": 0,
+    "new_articles": 1,
     "feeds_ok": 6,
     "feeds_failed": 0,
     "errors": [],
